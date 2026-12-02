@@ -1,0 +1,34 @@
+[general]
+name=Mapit GIS
+qgisMinimumVersion=3.44
+qgisMaximumVersion=4.99
+description=Work with your organisation's Mapit GIS Cloud projects in QGIS.
+about=Mapit GIS for QGIS connects QGIS to Mapit GIS Cloud, the service behind the Mapit GIS field apps. Mapit GIS Cloud is built for teams. It needs a Mapit GIS account: the plugin cannot create one, and an account comes from accepting your organisation's invitation. This version signs you in, shows your organisation and its cloud projects, downloads a read-only copy of a project to view, and brings that copy up to date with your crew's changes and releases. It also lists the web maps and WFS shared with you, and adds them to the map: a WFS as layers, a web map as a group of layers styled as on the portal, read with your own sign-in. It sends none of your project data to Mapit GIS Cloud, and editing and sending changes stay switched off until Mapit enables them.
+version=1.0.0
+author=Mapit GIS
+email=feedback@mapitgis.com
+tracker=https://github.com/MapitGIS/mapit-gis-qgis/issues
+repository=https://github.com/MapitGIS/mapit-gis-qgis
+homepage=https://github.com/MapitGIS/mapit-gis-qgis
+category=Web
+tags=cloud,sync,geopackage,field data
+icon=icon.png
+experimental=False
+deprecated=False
+changelog=
+    1.0.0 The first public release: the source code is published on GitHub and the plugin is offered in the QGIS plugin catalogue. It does what 0.3.2 did: sign in with the emailed code, see your organisation and its cloud projects, download a read-only copy to view and Get the latest, and add the web maps and WFS shared with you to the map. No project data is sent.
+    0.3.2 A copy that has been away from Mapit GIS Cloud too long to catch up (from 24 November 2026 the service forgets very old deletions) now answers Get the latest with Download again, for a fresh copy, instead of an error. No project data is sent.
+    0.3.1 The service is now named Mapit GIS Cloud throughout. The sign-in panel says an account comes from accepting your organisation's invitation. A refusal from Mapit GIS Cloud about a licence or about sending changes from QGIS shows its own words and keeps you signed in. No project data is sent.
+    0.3.0 Get the latest follows the sync service's new page cursor, which names the layer a page ended in, so two features sharing an id in different layers always both arrive. It works with Mapit GIS Cloud as it runs from 13 October 2026, and an older plugin keeps working. No project data is sent.
+    0.2.9 Phase 3, Check: a copy damaged outside the plugin (by QGIS's Browser, DB Manager or another tool) is named when you open it, and Get the latest answers Download again instead of a misleading message. The check only reads the copy. No project data is sent.
+    0.2.8 The panel's messages read as plain text, without a box; a refused sign-in shows its words and only Back; after Back the wait for another code counts down again. No project data is sent.
+    0.2.7 A WFS or web map layer whose features have heights draws without an error in QGIS 4, keeping the heights. No project data is sent.
+    0.2.6 A project's buttons sit on the same line as its title again, as web maps and WFS do. No project data is sent.
+    0.2.5 A web map's layers are now WFS layers, styled as on the portal, with every attribute in Identify and the attribute table. Cloud Content shows Projects, Web maps and WFS as separate boxes, each with its icon and a count. No project data is sent.
+    0.2.4 Cloud Content: the panel lists Projects, Web maps and WFS. Add to map puts a WFS's layers, or a web map as a group of styled layers, on the map, read with your own sign-in; viewers see what is shared with them. Signing out takes these layers off the map. No project data is sent.
+    0.2.3 Clearer notes after Get the latest: the release number no longer runs into the name of a removed layer, which is now quoted. No project data is sent.
+    0.2.2 Get the latest follows the portal's structure editor: a layer added there appears in the open project, a retired layer is named "(retired)", and a layer removed there is taken out of the copy and the map, with a note naming it. No project data is sent.
+    0.2.1 Get the latest is quicker after a large change: it receives up to 1,000 rows a request instead of 200. No project data is sent.
+    0.2.0 Keep the copy current: Get the latest brings the crew's changes and the project's releases into a view copy, in place, with the map paused while it writes. No project data is sent.
+    0.1.0 View a copy: sign in with the emailed code, your organisation, its invitations and its cloud projects, and download a read-only copy to view. No project data is sent.
+    0.0.1 Foundations: the plugin installs, shows About and unloads. Nothing is sent.

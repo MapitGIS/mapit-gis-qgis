@@ -1,0 +1,6 @@
+# The sync engine's source: mapit-geopackage-schema at this commit, copied by
+# scripts/update-engine.sh. CI compares both files with that commit (D42).
+commit b0e1fff4c163f90ff38ae927db89fe8442a964d7
+extension_version 8
+sha256 client.py 4006ff9074413edb882075432d7b956bb87f697e47500133ed87f29cffe00f19
+sha256 sync_extension.py 4c8eca51a22690dbba5aba8c4f61a28678ec8e770f226aad53126758d38ce014
